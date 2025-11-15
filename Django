@@ -1,0 +1,10 @@
+{% extends 'base.html' %}
+
+{% block title %}
+Home Page
+{% endblock %}
+
+{% block content %}
+<h3>Welcome Surabi!</h3>
+<p>This is the home page content.</p>
+{% endblock %}
